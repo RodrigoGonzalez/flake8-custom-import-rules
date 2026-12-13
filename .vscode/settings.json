@@ -1,4 +1,28 @@
 {
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+    "cursor.chat.narrowScrollbar": false,
+    "terminal.integrated.fontFamily": "MesloLGS NF",
+    "files.autoSave": "onFocusChange",
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/.venv": true,
+        "**/.roo": true,
+        "_archive": true
+    },
+    "search.exclude": {
+        ".ruff_cache/**": true,
+        "**/.venv": true,
+        "**/.venv/**": true,
+        "**/featurebyte/**": true,
+        "**/node_modules": false,
+        "**/node_modules/**": true,
+        "backups": true,
+        "reference-repos": true,
+        "stubs": true,
+        ".git": true,
+        ".github": true,
+        ".vscode": true
+    },
     "python.analysis.extraPaths": [
         "src"
     ]
